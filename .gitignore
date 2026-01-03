@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.venv/
+.env
+pip-wheel-metadata/
+*.egg-info/
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Python environment
+.python-version
+
+# Lock files
+uv.lock
